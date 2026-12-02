@@ -73,6 +73,24 @@
       "z": 0.05,
       "kind": "arena"
     },
+    "porta_pompae": {
+      "probe": [
+        0.0,
+        -10.135,
+        0.45
+      ],
+      "z": 0.45,
+      "kind": "passage"
+    },
+    "approach_east": {
+      "probe": [
+        22.825,
+        2.498,
+        0.0
+      ],
+      "z": 0.0,
+      "kind": "exterior"
+    },
     "cuneus_0": {
       "probe": [
         2.487,
@@ -322,6 +340,54 @@
       "w": 2.015,
       "h": 3.0,
       "check_wall": false
+    },
+    {
+      "id": "open_axis_S",
+      "type": "opening",
+      "a": "ambulacrum",
+      "b": "porta_pompae",
+      "center": [
+        0.0,
+        -13.01,
+        0.45
+      ],
+      "normal": [
+        0,
+        -1,
+        0
+      ],
+      "tangent": [
+        1,
+        0,
+        0
+      ],
+      "w": 3.0999999999999996,
+      "h": 3.0,
+      "check_wall": true
+    },
+    {
+      "id": "open_arch_E",
+      "type": "opening",
+      "a": "approach_east",
+      "b": "ambulacrum",
+      "center": [
+        19.458,
+        2.025,
+        0.45
+      ],
+      "normal": [
+        0.9902,
+        0.1393,
+        0
+      ],
+      "tangent": [
+        -0.1393,
+        0.9902,
+        0
+      ],
+      "w": 2.52,
+      "h": 3.0,
+      "check_wall": true
     },
     {
       "id": "open_vom_cuneus_0",
@@ -918,6 +984,30 @@
           0.0,
           6.96,
           1.231
+        ]
+      ],
+      "headroom_min": 2.1,
+      "kind": "arena"
+    },
+    {
+      "id": "stair_arena_S",
+      "a": "porta_pompae",
+      "b": "arena",
+      "entry": [
+        0.0,
+        -6.36,
+        0.05
+      ],
+      "exit": [
+        0.0,
+        -7.77,
+        0.45
+      ],
+      "steps": [
+        [
+          0.0,
+          -6.96,
+          0.25
         ]
       ],
       "headroom_min": 2.1,
