@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>Roman oval amphitheater — preview (orbit / walk)</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#1a1612;font-family:system-ui,sans-serif}
+  #hud{position:absolute;left:12px;top:10px;color:#f2efe8;font-size:13px;line-height:1.5;background:rgba(20,16,12,.58);padding:8px 12px;border-radius:6px;max-width:480px;pointer-events:none}
+  #bar{position:absolute;right:12px;top:10px;display:flex;gap:6px}
+  #bar button{background:#4a3d30;color:#fff;border:0;border-radius:5px;padding:7px 12px;cursor:pointer;font-size:13px}
+  #bar button.on{background:#b07a3c}
+  #cross{position:absolute;left:50%;top:50%;width:6px;height:6px;margin:-3px;border-radius:50%;background:#fff;opacity:.8;display:none}
+  #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#ddd;font-size:18px}
+</style>
+<script type="importmap">
+{ "imports": {
+  "three": "https://unpkg.com/three@0.187.0/build/three.module.js",
+  "three/addons/": "https://unpkg.com/three@0.187.0/examples/jsm/",
+  "three-mesh-bvh": "https://esm.sh/three-mesh-bvh@0.9.18?external=three"
+} }
+</script>
+</head>
+<body>
+<div id="load">loading model…</div>
+<div id="hud"></div>
+<div id="bar"><button id="bOrbit" class="on">Orbit 环绕</button><button id="bWalk">Walk 漫游</button><button id="bStart">Start 入口</button></div>
+<div id="cross"></div>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
